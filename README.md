@@ -1,2 +1,3 @@
 # BananaOS
-sandbox OS
+20M sandbox OS you can run some code
+basic functions
